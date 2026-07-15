@@ -17,4 +17,13 @@ class PersonaTest {
         // Assert (Verificar)
         assertEquals("Juan", nombre);
     }
+
+    @Test
+    void ShouldRecordTheSurnameThatUserWrote() {
+        Persona persona = new Persona("Juan", "Pérez", "12345678A", 2000);
+
+        String apellido = persona.getApellido();
+
+        assertEquals("Pérez", apellido);
+    }
 }
