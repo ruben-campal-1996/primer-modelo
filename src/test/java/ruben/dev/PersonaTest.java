@@ -1,0 +1,20 @@
+package ruben.dev;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+import org.junit.jupiter.api.Test;
+
+class PersonaTest {
+
+    @Test
+    void ShouldRecordTheNameThatUserWrote() {
+        // Arrange (Preparar)
+        Persona persona = new Persona("Juan", "Pérez", "12345678A", 2000);
+
+        // Act (Actuar)
+        String nombre = persona.getNombre();
+
+        // Assert (Verificar)
+        assertEquals("Juan", nombre);
+    }
+}
