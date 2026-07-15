@@ -39,13 +39,12 @@ class PersonaTest {
     @Test
     void shouldReturnBirthYear() {
 
-        
         Persona persona = new Persona("Juan", "Pérez", "12345678A", 2000);
 
-        
         int anioNacimiento = persona.getAnioNacimiento();
 
-        
         assertEquals(2000, anioNacimiento);
 }
+
+
 }

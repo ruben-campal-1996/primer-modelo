@@ -30,4 +30,8 @@ public class Persona {
     public int getAnioNacimiento() {
         return anioNacimiento;
     }
+
+    public int getEdad() {
+        
+    }
 }
