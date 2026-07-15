@@ -7,7 +7,7 @@ import org.junit.jupiter.api.Test;
 class PersonaTest {
 
     @Test
-    void ShouldRecordTheNameThatUserWrote() {
+    void shouldRecordTheName() {
         // Arrange (Preparar)
         Persona persona = new Persona("Juan", "Pérez", "12345678A", 2000);
 
@@ -19,7 +19,7 @@ class PersonaTest {
     }
 
     @Test
-    void ShouldRecordTheSurnameThatUserWrote() {
+    void shouldRecordTheSurname() {
         Persona persona = new Persona("Juan", "Pérez", "12345678A", 2000);
         
         String apellido = persona.getApellido();
@@ -28,11 +28,24 @@ class PersonaTest {
     }
     
     @Test
-    void ShouldRecordDniThatUserWrote() {
+    void shouldRecordDni() {
         Persona persona = new Persona("Juan", "Pérez", "12345678A", 2000);
-
-        String documento = persona.getDni();
-
+        
+        String documento = persona.getDocument();
+        
         assertEquals("12345678A", documento);
     }
+    
+    @Test
+    void shouldReturnBirthYear() {
+
+        
+        Persona persona = new Persona("Juan", "Pérez", "12345678A", 2000);
+
+        
+        int anioNacimiento = persona.getAnioNacimiento();
+
+        
+        assertEquals(2000, anioNacimiento);
+}
 }

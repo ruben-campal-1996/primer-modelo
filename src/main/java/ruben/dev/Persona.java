@@ -23,7 +23,11 @@ public class Persona {
         return apellido;
     }
     
-    public String getDni() {
+    public String getDocument() {
         return documento;
+    }
+
+    public int getAnioNacimiento() {
+        return anioNacimiento;
     }
 }
