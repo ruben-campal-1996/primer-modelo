@@ -22,4 +22,8 @@ public class Persona {
     public String getApellido() {
         return apellido;
     }
+    
+    public String getDni() {
+        return documento;
+    }
 }
