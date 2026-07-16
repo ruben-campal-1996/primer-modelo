@@ -14,8 +14,6 @@ public class Persona {
         this.apellido = apellido;
         this.documento = documento;
         this.anioNacimiento = anioNacimiento;
-
-
     }
 
     public String getNombre() {
