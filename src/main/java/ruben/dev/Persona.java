@@ -1,5 +1,7 @@
 package ruben.dev;
 
+import java.time.LocalDate;
+
 public class Persona {
 
     private String nombre;
@@ -32,6 +34,9 @@ public class Persona {
     }
 
     public int getEdad() {
-        
+    LocalDate fechaActual = LocalDate.now();
+    int anioActual = fechaActual.getYear();
+    return anioActual - anioNacimiento;    
     }
 }
+
